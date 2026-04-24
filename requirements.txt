@@ -1,0 +1,6 @@
+fastapi[standard]
+sqlalchemy
+jinja2
+itsdangerous
+pyjwt
+pytest

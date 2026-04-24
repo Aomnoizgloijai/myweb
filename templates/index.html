@@ -1,0 +1,21 @@
+{% extends "master.html" %}
+
+{%block content %}
+   <h1>{{ message }}</h1>
+    {% if score > 85 %}
+    <h1> Grade A</h1>
+    {% endif %}
+
+    {% if score > 75 and score < 85 %}
+    <h1> Grade B</h1>
+    {% endif %}
+    
+    <ul>
+        {% for a in activities %}
+        <li>{{ a }}</li>
+        {% endfor %}
+    </ul>
+    {% endblock %}
+    
+</body>
+</html>
